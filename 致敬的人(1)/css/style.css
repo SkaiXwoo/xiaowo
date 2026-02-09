@@ -1,0 +1,126 @@
+body{
+    font-family: "Roboto";
+    display: flex;
+    background-image: url("../images/launching.jpg");
+}
+
+.main-content{
+    text-align: center;
+    box-shadow: 0 0 20px #00000070;
+}
+
+.top-section{
+    background-color :#575fcf;
+    padding: 50px 0 50px 0;
+    color: #ecf0f1;
+}
+
+.top-section img{
+    width: 50%;
+    border-radius: 50%;
+}
+
+.top-section p{
+    margin: 5px 0 5px 0;
+}
+
+.top-section .email, .mobile{
+    font-size: 50x;
+}
+
+.main-content, .bottom-section{
+    background-color: rgb(150, 220, 255);
+    transition: 3s;
+}
+
+.middle-section{
+    position: relative;
+}
+
+.social{
+    position: absolute;
+    width: 100%;
+    top: -50px;
+}
+
+.social i {
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    color: beige;
+    background-color: blue;
+    border-radius: 50px;
+    line-height: 50px;
+    margin: 20px;
+}
+
+.bottom-section{
+    padding: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.bottom-section span{
+    display: block;
+    color: rgb(255, 89, 0);
+}
+
+.border{
+    width: 1px;
+    height: 40px;
+    background-color: rgb(255, 0, 0);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+body{
+    font-family: Roboto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login{
+    background-color: #0b132b;
+    width: 400px;
+    color: white;
+    padding: 40px;
+    box-shadow: 10px 10px 25px #000008;
+    text-align: center;
+    transition: 1s;
+}
+
+.login input{
+    display: block;
+    margin: 20px auto;
+    text-align: unset;
+    background: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 22px;
+    outline: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.login input[type="text"], .login input[type="password"]{
+    border: 2px solid #3498db;
+    width: 220px;
+}
+
+.login input[type="submit"]{
+    width: 150px;
+    border: 2px solid #09ff00;
+    cursor: pointer;
+}
+
+.login input[type="text"]:focus, .login input[type="password"]:focus{
+    border-color: #2ecc71;
+    width: 280px;
+    transition: 0.5s;
+}
+
+.login input[type="submit"]:hover{
+    background-color: #2ecc71;
+    transition: 0.5s;
+}

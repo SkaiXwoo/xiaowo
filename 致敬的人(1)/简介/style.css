@@ -1,0 +1,15 @@
+body{
+    font-family: "Roboto";
+    display: flex;
+    color: rgb(255, 0, 0);
+    transition: 2s;
+    
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(176, 255, 174);
+    transition: 5s;
+}

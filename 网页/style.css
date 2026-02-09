@@ -1,0 +1,38 @@
+body {
+    font-family: Arial;
+    background-color: #008f83;
+    transition: 1s;
+}
+
+.content {
+    background-color: rgb(255, 72, 0);
+    width: 300px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: rgb(174, 0, 255);
+}
+
+.content {
+    display:block ;
+    margin: 20px auto;
+    text-align: unset;
+    background: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 22px;
+    outline: none;
+    background-color: chocolate;
+    transition: 1s;
+}
+
+.content {
+    background-color: #ff3c00;
+    width: 400px;
+    color: rgb(251, 255, 0);
+    padding: 40px;
+    box-shadow: 10px 10px 25px #c541bf;
+    text-align: center;
+}

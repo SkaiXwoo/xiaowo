@@ -1,0 +1,31 @@
+body{
+    font-family: Roboto;
+    background-color: #ff0000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1.5s;
+}
+
+.login{
+    background-color: #ff0000;
+    width: 400px;
+    color: white;
+    padding: 40px;
+    box-shadow: 10px 10px 25px #000008;
+    text-align: center;
+    transition: 1s;
+}
+
+.login input{
+    display: block;
+    margin: 20px auto;
+    text-align: unset;
+    background: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 22px;
+    outline: none;
+    color: white;
+    transition: 0.5s;
+}
